@@ -1,0 +1,3 @@
+admin01,clave123,1
+juanperez,viaje2025,2
+luis13,lola2020,2
